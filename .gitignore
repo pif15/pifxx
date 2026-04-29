@@ -1,0 +1,44 @@
+# Unreal Engine
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln
+*.xcworkspace
+*.xcodeproj
+.vs/
+.idea/
+
+# Compiled source
+*.pdb
+*.pch
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Marketplace/plugin binaries
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Keep these
+!Content/
+!Source/
+!Config/
+!Plugins/*/Source/
+!Plugins/*/Content/
+!Plugins/*/Resources/
